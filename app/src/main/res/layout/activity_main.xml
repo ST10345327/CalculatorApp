@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_gradient"
+    android:padding="20dp">
+
+    <!-- Display area -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2"
+        android:orientation="vertical"
+        android:gravity="bottom|end"
+        android:paddingEnd="8dp"
+        android:paddingBottom="16dp">
+
+        <TextView
+            android:id="@+id/tvExpression"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:paddingBottom="4dp"
+            android:text=""
+            android:textColor="#C3000000"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvDisplay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="56sp"
+            android:fontFamily="sans-serif-light"
+            android:textColor="#000000"
+            android:maxLines="1"
+            android:ellipsize="end"/>
+    </LinearLayout>
+
+    <!-- Row 1: AC  +/-  %  div -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal" android:layout_marginBottom="10dp">
+        <Button android:id="@+id/btnClear"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginEnd="5dp" android:text="AC" android:textSize="18sp"
+            android:textColor="#FFFDFD" android:backgroundTint="#000000" app:cornerRadius="18dp"/>
+        <Button android:id="@+id/btnToggleSign"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:text="+/-"
+            android:textSize="18sp" android:textColor="#FFFFFF" android:backgroundTint="#898989"
+            app:cornerRadius="18dp"/>
+        <Button android:id="@+id/btnPercent"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:text="%"
+            android:textSize="18sp" android:textColor="#FFFFFF" android:backgroundTint="#888888"
+            app:cornerRadius="18dp"/>
+        <Button android:id="@+id/btnDivide"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:text="÷" android:textSize="22sp"
+            android:textColor="#FFFFFF" android:backgroundTint="#828282" app:cornerRadius="18dp"/>
+    </LinearLayout>
+
+    <!-- Row 2: 7  8  9  x -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal" android:layout_marginBottom="10dp">
+
+        <Button
+            android:id="@+id/btn7"
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="#B8FFFFFF"
+            android:text="7"
+            android:textColor="#000000"
+            android:textSize="22sp"
+            app:cornerRadius="18dp" />
+        <Button android:id="@+id/btn8"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:text="8"
+            android:textSize="22sp" android:textColor="#CC040202" android:backgroundTint="#B8FFFFFF"
+            app:cornerRadius="18dp"/>
+        <Button android:id="@+id/btn9"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:text="9"
+            android:textSize="22sp" android:textColor="#CC000000" android:backgroundTint="#B8FFFFFF"
+            app:cornerRadius="18dp"/>
+        <Button android:id="@+id/btnMultiply"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:text="×" android:textSize="22sp"
+            android:textColor="#CC000000" android:backgroundTint="#8AFFFFFF" app:cornerRadius="18dp"/>
+    </LinearLayout>
+
+    <!-- Row 3: 4  5  6  - -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal" android:layout_marginBottom="10dp">
+        <Button android:id="@+id/btn4"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginEnd="5dp" android:text="4" android:textSize="22sp"
+            android:textColor="#CC000000" android:backgroundTint="#B8FFFFFF" app:cornerRadius="18dp"/>
+        <Button android:id="@+id/btn5"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:text="5"
+            android:textSize="22sp" android:textColor="#CC000000" android:backgroundTint="#B8FFFFFF"
+            app:cornerRadius="18dp"/>
+        <Button android:id="@+id/btn6"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:text="6"
+            android:textSize="22sp" android:textColor="#CC000000" android:backgroundTint="#B8FFFFFF"
+            app:cornerRadius="18dp"/>
+        <Button android:id="@+id/btnSubtract"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:text="&#8722;" android:textSize="22sp"
+            android:textColor="#CC000000" android:backgroundTint="#8AFFFFFF" app:cornerRadius="18dp"/>
+    </LinearLayout>
+
+    <!-- Row 4: 1  2  3  + -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal" android:layout_marginBottom="10dp">
+        <Button android:id="@+id/btn1"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginEnd="5dp" android:text="1" android:textSize="22sp"
+            android:textColor="#CC000000" android:backgroundTint="#B8FFFFFF" app:cornerRadius="18dp"/>
+        <Button android:id="@+id/btn2"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:text="2"
+            android:textSize="22sp" android:textColor="#CC000000" android:backgroundTint="#B8FFFFFF"
+            app:cornerRadius="18dp"/>
+        <Button android:id="@+id/btn3"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:text="3"
+            android:textSize="22sp" android:textColor="#CC000000" android:backgroundTint="#B8FFFFFF"
+            app:cornerRadius="18dp"/>
+        <Button android:id="@+id/btnAdd"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:text="+" android:textSize="22sp"
+            android:textColor="#CC000000" android:backgroundTint="#8AFFFFFF" app:cornerRadius="18dp"/>
+    </LinearLayout>
+
+    <!-- Row 5: 0 (wide)  .  = -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal" android:layout_marginBottom="4dp">
+
+        <Button
+            android:id="@+id/btn0"
+            android:layout_width="9dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="2"
+            android:backgroundTint="#B8FFFFFF"
+            android:gravity="center_vertical|start"
+            android:paddingStart="28dp"
+            android:text="0"
+            android:textColor="#CC000000"
+            android:textSize="22sp"
+            app:cornerRadius="28dp" />
+        <Button android:id="@+id/btnDot"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:text="."
+            android:textSize="22sp" android:textColor="#CC000000" android:backgroundTint="#B8FFFFFF"
+            app:cornerRadius="18dp"/>
+        <Button android:id="@+id/btnEquals"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="5dp" android:text="=" android:textSize="22sp"
+            android:textColor="#FFFFFF" android:backgroundTint="#CC020101" app:cornerRadius="18dp"/>
+    </LinearLayout>
+
+</LinearLayout>
